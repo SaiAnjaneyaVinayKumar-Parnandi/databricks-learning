@@ -1,0 +1,17 @@
+order_id,order_date,customer_name,city,product,category,quantity,unit_price
+1001,2026-10-01,Ravi Kumar,Hyderabad,Laptop,Electronics,1,55000
+1002,2026-10-01,Anita Sharma,Bengaluru,Headphones,Electronics,2,1500
+1003,2026-10-02,Suresh Reddy,Hyderabad,Office Chair,Furniture,1,8500
+1004,2026-10-02,Priya Nair,Chennai,Notebook,Stationery,10,60
+1005,2026-10-03,Kiran Rao,Pune,Mobile Phone,Electronics,1,22000
+1006,2026-10-03,Meena Iyer,Chennai,Study Table,Furniture,1,12000
+1007,2026-10-04,Ravi Kumar,Hyderabad,Mouse,Electronics,3,700
+1008,2026-10-04,Arjun Das,Kolkata,Pen Pack,Stationery,5,120
+1009,2026-10-05,Anita Sharma,Bengaluru,Laptop,Electronics,1,58000
+1010,2026-10-05,Farhan Ali,Hyderabad,Bookshelf,Furniture,1,
+1011,2026-10-06,Kiran Rao,Pune,Headphones,Electronics,1,1500
+1012,2026-10-06,Lakshmi Devi,,Notebook,Stationery,20,60
+1013,2026-10-07,Priya Nair,Chennai,Office Chair,Furniture,2,8500
+1014,2026-10-07,Arjun Das,Kolkata,Mobile Phone,Electronics,1,21000
+1014,2026-10-07,Arjun Das,Kolkata,Mobile Phone,Electronics,1,21000
+1015,2026-10-08,Suresh Reddy,Hyderabad,Pen Pack,Stationery,4,120

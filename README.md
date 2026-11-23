@@ -9,6 +9,7 @@ Background: Informatica developer (12+ years) moving into the Databricks / Lakeh
 | # | Project | What it covers |
 |---|---------|----------------|
 | 01 | [Hello Databricks](01_hello_databricks/) | Notebooks, serverless compute, DataFrames, lazy evaluation, filter / groupBy / orderBy, writing a Delta table with `saveAsTable`, querying it with `%sql` |
+| 02 | [CSV Sales Cleaning](02_csv_sales/) | Uploading a CSV to a Unity Catalog Volume, `header` / `inferSchema`, data profiling (duplicates, nulls), `dropDuplicates`, rejected-rows table, `fillna`, overwrite save mode, SQL revenue check |
 
 ## Tech
 PySpark · Spark SQL · Delta Lake · Unity Catalog · Databricks Free Edition
