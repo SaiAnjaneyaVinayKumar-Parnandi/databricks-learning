@@ -1,0 +1,4 @@
+order_id,order_date,customer_name,city,product,category,quantity,unit_price,discount_pct
+1018,2026-10-10,Divya Rao,Hyderabad,Headphones,Electronics,2,1500,10
+1019,2026-10-10,Imran Khan,Chennai,Study Table,Furniture,1,12000,5
+1020,2026-10-11,Sneha Patil,Pune,Notebook,Stationery,15,60,0
