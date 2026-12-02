@@ -12,6 +12,7 @@ Background: Informatica developer (12+ years) moving into the Databricks / Lakeh
 | 02 | [CSV Sales Cleaning](02_csv_sales/) | Uploading a CSV to a Unity Catalog Volume, `header` / `inferSchema`, data profiling (duplicates, nulls), `dropDuplicates`, rejected-rows table, `fillna`, overwrite save mode, SQL revenue check |
 | 03 | [Product Profit](03_product_profit/) | Explicit schema (DDL string), reading a Delta table, left join as a lookup, orphan/unmatched detection, `withColumn` + `col()` derived columns, null behaviour in arithmetic vs `SUM`, `agg` + `alias`, matched/unmatched split, `DROP TABLE IF EXISTS` |
 | 04 | [Medallion Architecture](04_medallion/) | Bronze / Silver / Gold schemas; Bronze raw load (all strings, append, `ingested_at` + `_metadata.file_path` audit columns); Silver typing with `cast`, dedup on business key (survives duplicate loads), rejects + fill (overwrite); Gold built in SQL with `CREATE OR REPLACE TABLE ... AS SELECT` |
+| 05 | [Delta Lake Internals](05_delta_internals/) | `DESCRIBE HISTORY`, time travel (`VERSION AS OF` / `versionAsOf`), `RESTORE` to undo a duplicate load, day-2 incremental file, idempotent `MERGE` upsert (update + insert, safe to re-run), `DELETE` of resolved rejects, refreshing Gold, `DESCRIBE DETAIL`, auto compaction (`OPTIMIZE`), `VACUUM` and retention vs time travel |
 
 ## Tech
 PySpark · Spark SQL · Delta Lake · Unity Catalog · Databricks Free Edition

@@ -1,0 +1,6 @@
+order_id,order_date,customer_name,city,product,category,quantity,unit_price
+1010,2026-10-05,Farhan Ali,Hyderabad,Bookshelf,Furniture,1,6500
+1012,2026-10-06,Lakshmi Devi,Bengaluru,Notebook,Stationery,20,60
+1015,2026-10-08,Suresh Reddy,Hyderabad,Pen Pack,Stationery,4,120
+1016,2026-10-09,Nisha Verma,Pune,Laptop,Electronics,1,56000
+1017,2026-10-09,Rahul Menon,Kochi,Office Chair,Furniture,2,8500
