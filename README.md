@@ -15,6 +15,8 @@ Background: Informatica developer (12+ years) moving into the Databricks / Lakeh
 | 05 | [Delta Lake Internals](05_delta_internals/) | `DESCRIBE HISTORY`, time travel (`VERSION AS OF` / `versionAsOf`), `RESTORE` to undo a duplicate load, day-2 incremental file, idempotent `MERGE` upsert (update + insert, safe to re-run), `DELETE` of resolved rejects, refreshing Gold, `DESCRIBE DETAIL`, auto compaction (`OPTIMIZE`), `VACUUM` and retention vs time travel |
 | 06 | [Auto Loader](06_auto_loader/) | Volumes as landing zone, `readStream` + `cloudFiles`, `schemaLocation`, `_rescued_data`, audit columns, `writeStream` with checkpoint + `trigger(availableNow=True)`, idempotent file ingestion (re-run = 0 new rows, new file = only that file), schema evolution (`UNKNOWN_FIELD_EXCEPTION` → `mergeSchema`) |
 | 07 | [Jobs & Failures](07_jobs/) | 3-task Lakeflow Job (bronze → silver → gold) with dependencies, newest-version dedup with `row_number()` over a window, upstream-failed protection, root-cause analysis from task run output, Repair run, task retries, daily cron schedule (paused), job exported as YAML |
+| 08 | [Unity Catalog Governance](08_governance/) | Ownership & implicit privileges, `SHOW GRANTS`, USE CATALOG / USE SCHEMA / SELECT hierarchy, least-privilege `GRANT` to `account users`, dynamic view masking with `current_user()`, grants lost on `CREATE OR REPLACE VIEW`, `REVOKE` (no cascade), automatic lineage & impact analysis |
+
 
 ## Tech
 PySpark · Spark SQL · Delta Lake · Unity Catalog · Databricks Free Edition
