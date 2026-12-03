@@ -16,6 +16,7 @@ Background: Informatica developer (12+ years) moving into the Databricks / Lakeh
 | 06 | [Auto Loader](06_auto_loader/) | Volumes as landing zone, `readStream` + `cloudFiles`, `schemaLocation`, `_rescued_data`, audit columns, `writeStream` with checkpoint + `trigger(availableNow=True)`, idempotent file ingestion (re-run = 0 new rows, new file = only that file), schema evolution (`UNKNOWN_FIELD_EXCEPTION` → `mergeSchema`) |
 | 07 | [Jobs & Failures](07_jobs/) | 3-task Lakeflow Job (bronze → silver → gold) with dependencies, newest-version dedup with `row_number()` over a window, upstream-failed protection, root-cause analysis from task run output, Repair run, task retries, daily cron schedule (paused), job exported as YAML |
 | 08 | [Unity Catalog Governance](08_governance/) | Ownership & implicit privileges, `SHOW GRANTS`, USE CATALOG / USE SCHEMA / SELECT hierarchy, least-privilege `GRANT` to `account users`, dynamic view masking with `current_user()`, grants lost on `CREATE OR REPLACE VIEW`, `REVOKE` (no cascade), automatic lineage & impact analysis |
+| 09 | [Performance Concepts](09_performance/) | Reading `explain()` plans, narrow vs wide transformations, predicate pushdown & column pruning, partial → shuffle → final aggregation, `hashpartitioning`, ShuffledHashJoin vs BroadcastHashJoin, `F.broadcast()` hint and its risks, Photon, AQE, dynamic filtering, query profile |
 
 
 ## Tech
