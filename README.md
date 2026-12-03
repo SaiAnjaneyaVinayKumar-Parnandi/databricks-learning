@@ -17,6 +17,7 @@ Background: Informatica developer (12+ years) moving into the Databricks / Lakeh
 | 07 | [Jobs & Failures](07_jobs/) | 3-task Lakeflow Job (bronze → silver → gold) with dependencies, newest-version dedup with `row_number()` over a window, upstream-failed protection, root-cause analysis from task run output, Repair run, task retries, daily cron schedule (paused), job exported as YAML |
 | 08 | [Unity Catalog Governance](08_governance/) | Ownership & implicit privileges, `SHOW GRANTS`, USE CATALOG / USE SCHEMA / SELECT hierarchy, least-privilege `GRANT` to `account users`, dynamic view masking with `current_user()`, grants lost on `CREATE OR REPLACE VIEW`, `REVOKE` (no cascade), automatic lineage & impact analysis |
 | 09 | [Performance Concepts](09_performance/) | Reading `explain()` plans, narrow vs wide transformations, predicate pushdown & column pruning, partial → shuffle → final aggregation, `hashpartitioning`, ShuffledHashJoin vs BroadcastHashJoin, `F.broadcast()` hint and its risks, Photon, AQE, dynamic filtering, query profile |
+| 10 | [Declarative Pipeline (capstone)](10_declarative_pipeline/) | Lakeflow Spark Declarative Pipelines (`pyspark.pipelines`): Auto Loader streaming table, materialized views, auto-built dependency graph, expectations (`expect_or_drop` vs `expect`, counted in UI), newest-version dedup, Gold business metrics, incremental refresh ("No change" vs "Full recompute") |
 
 
 ## Tech
